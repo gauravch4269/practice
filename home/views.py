@@ -32,7 +32,7 @@ def contact(request):
             
         )
         contact.save()
-        messages.success(request, "Your submission was successfull !")
+        messages.success(request, " successfull !")
 
     return render(request, "contact.html")
     #return HttpResponse("this is contact page")
